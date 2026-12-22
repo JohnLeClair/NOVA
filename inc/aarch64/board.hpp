@@ -35,6 +35,9 @@
 #elif defined (BOARD_broadcom_bcm2711)
 #include "board_broadcom_bcm2711.hpp"
 
+#elif defined (BOARD_broadcom_bcm2712)
+#include "board_broadcom_bcm2712.hpp"
+
 #elif defined (BOARD_hisilicon_hi3660)
 #include "board_hisilicon_hi3660.hpp"
 

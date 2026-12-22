@@ -64,6 +64,7 @@ For CPUs with ARMv8-A architecture and boards with
 | Amlogic G12B                          | `make ARCH=aarch64 BOARD=amlogic_g12b`       |
 | Amlogic SM1                           | `make ARCH=aarch64 BOARD=amlogic_sm1`        |
 | Broadcom BCM2711                      | `make ARCH=aarch64 BOARD=broadcom_bcm2711`   |
+| Broadcom BCM2712                      | `make ARCH=aarch64 BOARD=broadcom_bcm2712`   |
 | HiSilicon Hi3660                      | `make ARCH=aarch64 BOARD=hisilicon_hi3660`   |
 | NVIDIA Tegra X1                       | `make ARCH=aarch64 BOARD=nvidia_tegrax1`     |
 | NVIDIA Tegra X2                       | `make ARCH=aarch64 BOARD=nvidia_tegrax2`     |
